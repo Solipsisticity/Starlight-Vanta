@@ -13,7 +13,7 @@ const SECTIONS = [
     id: "who",
     heading: "Who is responsible",
     body: [
-      "Starlight Vanta is operated by Starlight Solutions, Inc., a Wyoming corporation (“Starlight”, “we”, “us”), which is the controller or business responsible for the personal information described here. This notice applies to vanta.starsolenterprise.com, supplements the company-wide Privacy Policy at starsolenterprise.com/privacy, and controls for Vanta-specific processing. Questions and requests can be sent to privacy@starsolenterprise.com.",
+      "The operator of Starlight Vanta does business as Starlight Solutions (“Starlight”, “we”, “us”) and is the controller or business responsible for the personal information described here. This notice applies to vanta.starsolenterprise.com, supplements the company-wide Privacy Policy at starsolenterprise.com/privacy, and controls for Vanta-specific processing. Questions and requests can be sent to privacy@starsolenterprise.com.",
     ],
   },
   {
@@ -112,7 +112,7 @@ export default function Privacy() {
     <>
       <LegalPage
         title="Privacy policy"
-        updated="13 November 2026"
+        updated="8 December 2026"
         intro={[
           "This policy explains the limited information Starlight Vanta processes, the purposes for which it is used, and your available choices and rights.",
         ]}

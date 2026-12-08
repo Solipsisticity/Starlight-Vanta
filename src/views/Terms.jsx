@@ -5,7 +5,7 @@ const SECTIONS = [
     id: "agreement",
     heading: "Agreement",
     body: [
-      "These Terms govern your use of Starlight Vanta at vanta.starsolenterprise.com, operated by Starlight Solutions, Inc., a Wyoming corporation. By using the site you accept them, together with our Privacy Policy, Cookie Policy, and the company-wide Terms of Service at starsolenterprise.com/terms. These product terms control for subjects they address specifically; the company-wide terms govern other matters. If you do not accept them, do not use the site.",
+      "These Terms govern your use of Starlight Vanta at vanta.starsolenterprise.com. The site operator does business as Starlight Solutions. By using the site you accept them, together with our Privacy Policy, Cookie Policy, and the company-wide Terms of Service at starsolenterprise.com/terms. These product terms control for subjects they address specifically; the company-wide terms govern other matters. If you do not accept them, do not use the site.",
       "There is no account to create, so acceptance is by use. You must be old enough to enter into a binding agreement where you live, and at least 13 years old, to use the site.",
     ],
   },
@@ -103,8 +103,8 @@ const SECTIONS = [
     id: "law",
     heading: "Governing law",
     body: [
-      "Wyoming law and applicable United States federal law govern these Terms, without regard to conflict-of-law rules. Before bringing a claim, write to legal@starsolenterprise.com so we can try to resolve it informally within 30 days. This does not prevent urgent injunctive relief or a filing needed to preserve a legal deadline.",
-      "Except where mandatory law provides otherwise, any dispute not resolved informally must be brought in a court with jurisdiction in Wyoming. Nothing here removes mandatory consumer protections or forums available where you live.",
+      "Applicable law determines which laws govern these Terms and which courts may hear a dispute. Before bringing a claim, write to legal@starsolenterprise.com so we can try to resolve it informally within 30 days. This does not prevent urgent injunctive relief or a filing needed to preserve a legal deadline.",
+      "Nothing here removes mandatory consumer protections or forums available where you live.",
       "If any provision of these Terms is found unenforceable, the rest remain in force. Not enforcing a provision straight away does not waive it.",
       "The English version is the original and controlling version. Any translation is offered solely for convenience and accessibility. Although we use reasonable care, we cannot guarantee that a translation is complete, current or error-free. If a translation conflicts with the English version, the English version governs unless applicable law requires otherwise.",
     ],
@@ -121,9 +121,9 @@ export default function Terms() {
     <>
       <LegalPage
         title="Terms of service"
-        updated="13 November 2026"
+        updated="8 December 2026"
         intro={[
-          "Terms for a free tool operated by Starlight Solutions, Inc. The sections on generated names, donations, infrastructure and liability deserve particular attention.",
+          "Terms for a free tool operated by Starlight Solutions. The sections on generated names, donations, infrastructure and liability deserve particular attention.",
         ]}
         sections={SECTIONS}
       />
